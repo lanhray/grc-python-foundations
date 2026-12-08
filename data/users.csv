@@ -1,0 +1,11 @@
+user_id,name,email,department,role,mfa_enabled,last_login,status
+U001,Ada Brooks,ada.brooks@example.com,Finance,user,true,2026-12-01,active
+U002,Ben Okafor,ben.okafor@example.com,Engineering,admin,true,2026-11-28,active
+U003,Cara Lin,cara.lin@example.com,Engineering,user,false,2026-12-03,active
+U004,Dev Patel,dev.patel@example.com,HR,user,true,2026-07-14,active
+U005,Eli Moreno,eli.moreno@example.com,Finance,admin,false,2026-12-02,active
+U006,Fay Adeyemi,fay.adeyemi@example.com,Sales,user,true,2026-08-30,active
+U007,Gus Novak,gus.novak@example.com,Engineering,user,true,2026-12-04,terminated
+U008,Hana Sato,hana.sato@example.com,IT,admin,true,2026-12-05,active
+U009,Ivan Cole,ivan.cole@example.com,Sales,user,false,2026-06-01,active
+U010,Jo Mensah,jo.mensah@example.com,HR,user,true,2026-11-20,active
