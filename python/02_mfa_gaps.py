@@ -3,19 +3,19 @@
 all_users = ["ada", "ben", "cara", "dev", "eli"]
 mfa_enabled = ["ada", "ben", "eli"]
 
-def find_mfa_gaps(all_users, mfa_enabled):
+def find_mfa_gaps(users, mfa_list):
     gaps = []
-    for user in all_users:
-        if user not in mfa_enabled:
+    for user in users:
+        if user not in mfa_list:
             gaps.append(user)
     return gaps
 
 gaps = find_mfa_gaps(all_users, mfa_enabled)
-print ("Users without MFA enabled:")
+print("Users without MFA enabled:")
 for user in gaps:
-    print("_", user)
+    print("-", user)
 
-print (f"{len(gaps)} of {len(all_users)} user lack MFA enforcement.")
+print(f"{len(gaps)} of {len(all_users)} user lack MFA.")
 
 coverage = (len(all_users) - len(gaps)) / len(all_users) * 100
-print (f"MFA coverage: {coverage:.0f}%")
+print(f"MFA coverage: {coverage:.0f}%")
